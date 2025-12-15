@@ -1,0 +1,7 @@
+{
+  "name": "newest tree",
+  "description": "A high-fidelity 3D interactive experience featuring a dynamic, morphing Christmas tree with a luxurious gold and emerald aesthetic, powered by React Three Fiber and Shaders.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
